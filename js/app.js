@@ -1,4 +1,4 @@
-const WHATSAPP_NUMERO = "5511999999999"; // Troque pelo seu número com DDI + DDD
+const WHATSAPP_NUMERO = "5511959758430"; // Troque pelo seu número com DDI + DDD
 const STORAGE_KEY = "moda_urbana_carrinho_v1";
 
 const PRODUTOS = [
